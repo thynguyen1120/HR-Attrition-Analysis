@@ -70,24 +70,6 @@ Attrition = 0.3731 − 0.00000595 × MonthlyIncome − 0.00398 × Age − 0.0038
 
 ---
 
-## 🚀 How to Run
-  1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
-
-	2.	Install dependencies:
-
-  pip install pandas numpy matplotlib seaborn
-
-
-	3.	Run the analysis:
-
-  python hr_data_analysis.py
-
-
-
-⸻
 
 📜 License
 
